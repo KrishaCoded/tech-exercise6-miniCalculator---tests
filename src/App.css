@@ -1,0 +1,64 @@
+/* Centers the calculator on your web page screen */
+.calculator-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 40px;
+  font-family: sans-serif;
+}
+
+/* The outer card body of the calculator */
+.calculator {
+  width: 320px;
+  background-color: #2a2a2a;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+
+/* The neon green numbers display bar */
+.display {
+  background-color: #111;
+  color: #00ff66;
+  font-family: monospace;
+  font-size: 2.5rem;
+  padding: 15px;
+  text-align: right;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  height: 50px;
+}
+
+/* Grid parameters to automatically line up 4 buttons per row */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Base style layout for all buttons */
+button {
+  padding: 20px;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #444;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover { background-color: #555; }
+
+/* Bright orange coloring for operators (+, -, *, /) */
+.btn-op { background-color: #ff9f0a; }
+.btn-op:hover { background-color: #cc7f08; }
+
+/* Red color for the clear button and makes it span 3 columns wide */
+.btn-clear { background-color: #ff3b30; grid-column: span 3; }
+
+/* Makes the 0 button span 2 columns wide */
+.btn-zero { grid-column: span 2; }
+
+/* Green color for the equals sign button and spans 2 columns wide */
+.btn-equal { background-color: #34c759; grid-column: span 2; }
