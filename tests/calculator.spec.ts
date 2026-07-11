@@ -1,5 +1,6 @@
 import {test, expect } from '@playwright/test';
 
+//Playwright System Test
 test('simulates browser math clicks and displays answer correctly', async ({ page }) => {
   await page.goto('http://localhost:5173/');
 

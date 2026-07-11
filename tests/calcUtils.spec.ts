@@ -1,7 +1,7 @@
 import { expect, test } from 'vitest';
 import {evaluate } from '../src/calculatorUtils';
 
-//unit test to check our math formulas work under the hood
+//Vitest unit testing to check math formulas work under the hood
 test('performs basic math calculations correctly', () => {
     expect(evaluate('10','5','+')).toBe('15');
     expect(evaluate('20', '4', '/')).toBe('5');

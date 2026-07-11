@@ -19,17 +19,17 @@ function App() {
 
 // updated to handle multiple chained operations seamlessly
   const chooseOperation = (chosenOp: string) => {
-    // If the user already typed a previous number and an operator, calculate the running total first before moving to next symbol
+    // If user already typed a previous number & an operator, calculate running total first before moving to next symbol
     if (prev && op) {
       const runningTotal = evaluate(prev, display, op);
       setPrev(runningTotal);
     } else {
-      // Otherwise, just save the current display value to memory
+      // else, just save current display value to memory
       setPrev(display);
     }
 
-    setOp(chosenOp);  // Remember the new operator symbol
-    setDisplay("0");  // Clear the screen for the next input number
+    setOp(chosenOp);  // Rembr new operator symbol
+    setDisplay("0");  // Clear screen for the next input number
   };
 
   //when = is clicked
